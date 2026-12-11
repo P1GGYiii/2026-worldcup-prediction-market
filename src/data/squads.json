@@ -1,7 +1,7 @@
 {
   "_meta": {
     "purpose": "Full national-team squads scraped from transfermarkt. Powers the 'what if X gets injured' scenario panel in TeamDetailDrawer. Refreshed by the daily fetch-absences cron alongside absences.json.",
-    "updated_at": "2026-12-09T23:53:07.818Z",
+    "updated_at": "2026-12-11T02:17:12.948Z",
     "source": "transfermarkt squad pages"
   },
   "squads": {
